@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="LUMI" version="1.0"
+ xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+ xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2">
+ <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
+ <organizations default="ORG">
+  <organization identifier="ORG"><title>Portrait d’une IPM Freelance</title>
+   <item identifier="ACTIVITY" identifierref="SCO"><title>Portrait d’une IPM Freelance</title>
+    
+   </item>
+  </organization>
+ </organizations>
+ <resources>
+  <resource identifier="SCO" type="webcontent" adlcp:scormtype="sco" href="index.html">
+   <file href="index.html"/>
+   <file href="media/editor-media/images/image-lkmkWbmp.png"/>
+   <file href="media/editor-media/images/image-bcyXbrO4.png"/>
+   <file href="media/editor-media/images/image-XXEvGZkI.png"/>
+   <file href="media/editor-media/images/image-Eih8jfkf.png"/>
+   <file href="media/editor-media/images/image-abelN3AP.png"/>
+   <file href="media/editor-media/images/image-0T767ikE.png"/>
+   <file href="media/editor-media/images/image-BDWgUwiu.png"/>
+   <file href="media/editor-media/images/image-6GegocLm.png"/>
+   <file href="media/editor-media/images/image-FJgjj3tw.png"/>
+   <file href="media/editor-media/images/image-mZNGrNWW.png"/>
+   <file href="media/editor-media/images/image-Fduci8ZD.png"/>
+   <file href="media/editor-media/images/image-2soT8ehA.jpg"/>
+   <file href="media/editor-media/images/image-SsfKALxL.png"/>
+   <file href="media/editor-media/images/image-ugnIlTt8.png"/>
+   <file href="media/editor-media/images/image-HBj9P3On.png"/>
+   <file href="media/editor-media/images/image-mnaCuAKO.png"/>
+   <file href="media/editor-media/images/image-WnGrF4EP.png"/>
+   <file href="SCORM_API_wrapper.js"/>
+   <file href="h5p-adaptor.js"/>
+  </resource>
+ </resources>
+</manifest>
